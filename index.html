@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ideas | Suitmedia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="/" class="brand">
+        <img src="site-logo.webp"
+         alt="Suitmedia Logo"
+         class="brand-icon">
+      </a>
+
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link">Work</a></li>
+          <li><a href="#" class="nav-link">About</a></li>
+          <li><a href="#" class="nav-link">Services</a></li>
+          <li><a href="#" class="nav-link is-active" aria-current="page">Ideas</a></li>
+          <li><a href="#" class="nav-link">Careers</a></li>
+          <li><a href="#" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner" id="banner">
+    <div class="banner-media" id="bannerMedia">
+      <img
+        src="https://assets.st-note.com/production/uploads/images/156797247/rectangle_large_type_2_e90b9017a25ca1cc39472eaa003d5616.jpeg?width=1280"
+        alt="Ilustrasi sketsa brainstorming ide"
+        class="banner-img"
+        id="bannerImg"
+      />
+      <div class="banner-overlay" aria-hidden="true"></div>
+    </div>
+
+    <div class="banner-text" id="bannerText">
+      <h1 class="banner-title">Ideas</h1>
+      <p class="banner-subtitle">Where all our great things begin</p>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="page-content">
+    <div class="container">
+
+      <!-- Toolbar: info jumlah item + sort + per-page -->
+      <div class="list-toolbar">
+        <p class="showing-info" id="showingInfo">Showing 1 - 10 of 100</p>
+
+        <div class="toolbar-controls">
+          <div class="control">
+            <label for="perPageSelect">Show per page:</label>
+            <select id="perPageSelect" name="perPage" class="control-select">
+              <option value="10">10</option>
+              <option value="20">20</option>
+              <option value="50">50</option>
+            </select>
+          </div>
+
+          <div class="control">
+            <label for="sortSelect">Sort by:</label>
+            <select id="sortSelect" name="sort" class="control-select">
+              <option value="-published_at">Newest</option>
+              <option value="published_at">Oldest</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Isi kartu di-generate otomatis oleh script.js -->
+      <div class="posts-grid" id="postsGrid"></div>
+
+      <!-- Pagination, nomor halaman juga di-generate oleh script.js -->
+      <nav class="pagination" id="pagination" aria-label="Pagination">
+        <button type="button" class="page-btn" id="firstPageBtn" aria-label="Halaman pertama">&laquo;</button>
+        <button type="button" class="page-btn" id="prevPageBtn" aria-label="Halaman sebelumnya">&lsaquo;</button>
+
+        <ul class="page-list" id="pageList"></ul>
+
+        <button type="button" class="page-btn" id="nextPageBtn" aria-label="Halaman berikutnya">&rsaquo;</button>
+        <button type="button" class="page-btn" id="lastPageBtn" aria-label="Halaman terakhir">&raquo;</button>
+      </nav>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
